@@ -1683,21 +1683,39 @@ Product Area
         margin: 0;
       }
 
-      /* Cascade Grid */
+      /* Product Horizontal Scroll Track */
       .product-cascade-grid {
-        display: grid;
-        grid-template-columns: repeat(4, 1fr);
-        gap: 20px;
-        align-items: start;
+        display: flex;
+        overflow-x: auto;
+        gap: 24px;
+        align-items: stretch;
+        padding: 20px 5px 35px 5px;
+        scroll-snap-type: x mandatory;
+        scroll-behavior: smooth;
+        -webkit-overflow-scrolling: touch;
+        scrollbar-width: none; /* Firefox */
+        -ms-overflow-style: none; /* IE/Edge */
       }
-     
+      .product-cascade-grid::-webkit-scrollbar {
+        display: none; /* WebKit browsers */
+        width: 0;
+        height: 0;
+      }
+      .c-card-wrapper {
+        flex: 0 0 340px;
+        width: 340px;
+        max-width: 85vw;
+        scroll-snap-align: start;
+        margin-top: 0 !important;
+      }
 
       /* C-Card Design */
       .c-card {
         position: relative;
         overflow: hidden;
         border-radius: 30px;
-        min-height: 350px;
+        min-height: 360px;
+        height: 100%;
         display: flex;
         flex-direction: column;
         justify-content: space-between;
@@ -1810,24 +1828,37 @@ Product Area
         font-size: 0.75rem;
       }
 
-      /* Responsive Fixes */
-      @media (max-width: 1199px) {
-        .product-cascade-grid {
-          grid-template-columns: repeat(2, 1fr);
-          gap: 30px;
-        }
-        .c-card-wrapper:nth-child(1) { margin-top: 0; }
-        .c-card-wrapper:nth-child(2) { margin-top: 50px; }
-        .c-card-wrapper:nth-child(3) { margin-top: 0; }
-        .c-card-wrapper:nth-child(4) { margin-top: 50px; }
+      /* Slider Nav Controls */
+      .prod-slider-nav {
+        display: flex;
+        gap: 12px;
+        margin-top: 18px;
       }
+      .prod-nav-btn {
+        width: 44px;
+        height: 44px;
+        border-radius: 50%;
+        background: rgba(255,255,255,0.08);
+        border: 1px solid rgba(255,255,255,0.18);
+        color: #fff;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        cursor: pointer;
+        transition: all 0.3s ease;
+        outline: none;
+      }
+      .prod-nav-btn:hover {
+        background: #a855f7;
+        border-color: #a855f7;
+        color: #fff;
+        transform: translateY(-2px);
+        box-shadow: 0 6px 18px rgba(168,85,247,0.4);
+      }
+
+      /* Responsive Fixes */
       @media (max-width: 991px) {
         .product-header-split .sec-title { font-size: 2.2rem; }
-        .product-cascade-grid {
-          grid-template-columns: 1fr;
-          gap: 40px;
-        }
-        .c-card-wrapper:nth-child(n) { margin-top: 0; }
         .c-card { min-height: 350px; }
         .c-desc { max-height: none; opacity: 1; margin-bottom: 25px; transform: translateY(0); }
       }
@@ -1847,17 +1878,39 @@ Product Area
           <div class="right">
             <h4>Work Smarter.</h4>
             <p>Our powerful ERP and management solutions boost ROI by enhancing efficiency, structuring data, and cutting operational costs.</p>
+            <div class="prod-slider-nav">
+              <button class="prod-nav-btn prev" id="prodPrevBtn" aria-label="Previous Product"><i class="fa-solid fa-arrow-left"></i></button>
+              <button class="prod-nav-btn next" id="prodNextBtn" aria-label="Next Product"><i class="fa-solid fa-arrow-right"></i></button>
+            </div>
           </div>
         </div>
 
-        <!-- The Cascade Grid -->
-        <div class="product-cascade-grid">
+        <!-- The Horizontal Scroll Track -->
+        <div class="product-cascade-grid" id="productScrollContainer">
           
           <!-- Card 1 -->
           <div class="c-card-wrapper">
-            <div class="c-card wow fadeInUp" data-wow-delay="0.2s" style="background: linear-gradient(180deg, rgba(180,83,9,0) 0%, rgba(3,2,10,0.95) 100%), url('assets/img/product/stayleap.png') center/cover no-repeat;">
+            <div class="c-card wow fadeInUp" data-wow-delay="0.15s" style="background: linear-gradient(180deg, rgba(37,99,235,0.1) 0%, rgba(3,2,10,0.95) 100%), url('assets/img/rfq360pro.png') center/contain no-repeat, #0b1329;">
               <div class="c-card-top">
                 <span class="c-index">01/</span>
+                <div class="c-icon" style="color: #60a5fa;"><i class="fa-solid fa-file-contract"></i></div>
+              </div>
+              <div class="c-card-content">
+                <h5 class="c-subtitle" style="color: #60a5fa;">Procurement &amp; Commercial</h5>
+                <h3 class="c-title">RFQ360 Pro</h3>
+                <p class="c-desc">
+                  End-to-end procurement, quotation, landed-costing, and commercial management platform for trading &amp; industrial supply companies.
+                </p>
+                <a href="products.php#rfq360pro" class="c-explore">Explore more <i class="fa-solid fa-arrow-right" style="background: #2563eb;"></i></a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Card 2 -->
+          <div class="c-card-wrapper">
+            <div class="c-card wow fadeInUp" data-wow-delay="0.2s" style="background: linear-gradient(180deg, rgba(180,83,9,0) 0%, rgba(3,2,10,0.95) 100%), url('assets/img/product/stayleap.png') center/cover no-repeat;">
+              <div class="c-card-top">
+                <span class="c-index">02/</span>
                 <div class="c-icon"><i class="fa-solid fa-hotel"></i></div>
               </div>
               <div class="c-card-content">
@@ -1871,11 +1924,11 @@ Product Area
             </div>
           </div>
 
-          <!-- Card 2 (Lowered by 100px) -->
+          <!-- Card 3 -->
           <div class="c-card-wrapper">
-            <div class="c-card wow fadeInUp" data-wow-delay="0.3s" style="background: linear-gradient(180deg, rgba(14,116,144,0) 0%, rgba(3,2,10,0.95) 100%), url('assets/img/product/warehouse.png') center/cover no-repeat;">
+            <div class="c-card wow fadeInUp" data-wow-delay="0.25s" style="background: linear-gradient(180deg, rgba(14,116,144,0) 0%, rgba(3,2,10,0.95) 100%), url('assets/img/product/warehouse.png') center/cover no-repeat;">
               <div class="c-card-top">
-                <span class="c-index">02/</span>
+                <span class="c-index">03/</span>
                 <div class="c-icon"><i class="fa-solid fa-warehouse"></i></div>
               </div>
               <div class="c-card-content">
@@ -1889,11 +1942,11 @@ Product Area
             </div>
           </div>
 
-          <!-- Card 3 (Lowered by 50px) -->
+          <!-- Card 4 -->
           <div class="c-card-wrapper">
-            <div class="c-card wow fadeInUp" data-wow-delay="0.4s" style="background: linear-gradient(180deg, rgba(180,83,9,0) 0%, rgba(3,2,10,0.95) 100%), url('assets/img/product/garage.png') center/cover no-repeat;">
+            <div class="c-card wow fadeInUp" data-wow-delay="0.3s" style="background: linear-gradient(180deg, rgba(180,83,9,0) 0%, rgba(3,2,10,0.95) 100%), url('assets/img/product/garage.png') center/cover no-repeat;">
               <div class="c-card-top">
-                <span class="c-index">03/</span>
+                <span class="c-index">04/</span>
                 <div class="c-icon"><i class="fa-solid fa-car"></i></div>
               </div>
               <div class="c-card-content">
@@ -1907,11 +1960,11 @@ Product Area
             </div>
           </div>
 
-          <!-- Card 4 (Lowered by 120px) -->
+          <!-- Card 5 -->
           <div class="c-card-wrapper">
-            <div class="c-card wow fadeInUp" data-wow-delay="0.5s" style="background: linear-gradient(180deg, rgba(16,185,129,0) 0%, rgba(3,2,10,0.95) 100%), url('assets/img/product/mediflow.png') center/cover no-repeat, radial-gradient(circle at 100% 0%, rgba(16,185,129,0.2) 0%, transparent 70%), #111;">
+            <div class="c-card wow fadeInUp" data-wow-delay="0.35s" style="background: linear-gradient(180deg, rgba(16,185,129,0) 0%, rgba(3,2,10,0.95) 100%), url('assets/img/product/mediflow.png') center/cover no-repeat, radial-gradient(circle at 100% 0%, rgba(16,185,129,0.2) 0%, transparent 70%), #111;">
               <div class="c-card-top">
-                <span class="c-index">04/</span>
+                <span class="c-index">05/</span>
                 <div class="c-icon"><i class="fa-solid fa-stethoscope"></i></div>
               </div>
               <div class="c-card-content">
@@ -1925,10 +1978,90 @@ Product Area
             </div>
           </div>
 
+          <!-- Card 6 -->
+          <div class="c-card-wrapper">
+            <div class="c-card wow fadeInUp" data-wow-delay="0.4s" style="background: linear-gradient(180deg, rgba(236,72,153,0.1) 0%, rgba(3,2,10,0.95) 100%), url('assets/img/Ecommerce.png') center/contain no-repeat, #500724;">
+              <div class="c-card-top">
+                <span class="c-index">06/</span>
+                <div class="c-icon" style="color:#ec4899;"><i class="fa-solid fa-store"></i></div>
+              </div>
+              <div class="c-card-content">
+                <h5 class="c-subtitle" style="color: #ec4899;">E-Commerce Suite</h5>
+                <h3 class="c-title">Web &amp; Mobile Shopping</h3>
+                <p class="c-desc">
+                  Conversion-focused store platform — manage web store and native iOS/Android apps from one admin panel.
+                </p>
+                <a href="products.php#ecommerce" class="c-explore">Explore more <i class="fa-solid fa-arrow-right" style="background: #db2777;"></i></a>
+              </div>
+            </div>
+          </div>
+
         </div> <!-- /cascade-grid -->
 
       </div>
     </section>
+
+    <script>
+      (function(){
+        var grid = document.getElementById('productScrollContainer');
+        var prev = document.getElementById('prodPrevBtn');
+        var next = document.getElementById('prodNextBtn');
+        if(!grid) return;
+
+        var autoTimer = null;
+        var stepAmount = 364; // Approx width of card + gap
+
+        function stepNext(){
+          var maxScroll = grid.scrollWidth - grid.clientWidth;
+          if(grid.scrollLeft >= maxScroll - 15){
+            grid.scrollTo({ left: 0, behavior: 'smooth' });
+          } else {
+            grid.scrollBy({ left: stepAmount, behavior: 'smooth' });
+          }
+        }
+
+        function startAuto(){
+          stopAuto();
+          autoTimer = setInterval(stepNext, 3000);
+        }
+
+        function stopAuto(){
+          if(autoTimer){ clearInterval(autoTimer); autoTimer = null; }
+        }
+
+        // Start auto-scroll
+        startAuto();
+
+        // Pause auto-scroll on hover or touch interaction
+        grid.addEventListener('mouseenter', stopAuto);
+        grid.addEventListener('mouseleave', startAuto);
+        grid.addEventListener('touchstart', stopAuto, { passive: true });
+        grid.addEventListener('touchend', function(){
+          setTimeout(startAuto, 4000);
+        }, { passive: true });
+
+        if(prev){
+          prev.addEventListener('click', function(){
+            stopAuto();
+            var maxScroll = grid.scrollWidth - grid.clientWidth;
+            if(grid.scrollLeft <= 15){
+              grid.scrollTo({ left: maxScroll, behavior: 'smooth' });
+            } else {
+              grid.scrollBy({ left: -stepAmount, behavior: 'smooth' });
+            }
+            setTimeout(startAuto, 5000);
+          });
+        }
+
+        if(next){
+          next.addEventListener('click', function(){
+            stopAuto();
+            stepNext();
+            setTimeout(startAuto, 5000);
+          });
+        }
+      })();
+    </script>
 
     <style>
       .new-brand-sec {

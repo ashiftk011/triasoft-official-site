@@ -1,21 +1,20 @@
 <!DOCTYPE html>
-<html class="no-js" lang="zxx">
+<html class="no-js" lang="en">
   <head>
     <meta charset="utf-8" />
     <meta http-equiv="x-ua-compatible" content="ie=edge" />
-    <title>
-      Triasoft - Web & App Development Services for Digital Transformation
-    </title>
-    <meta name="author" content="Atek" />
+    <title>Contact Triasoft | Demo of RFQ360 Pro, StayLeap &amp; Stoccoz</title>
+    <meta name="author" content="Triasoft" />
     <meta
       name="description"
-      content="Atek - It Business and Consulting Service Html Template"
-    />
-    <meta
-      name="keywords"
-      content="Atek - It Business and Consulting Service Html Template"
+      content="Contact Triasoft for a demo of RFQ360 Pro (RFQ management system), StayLeap (PG &amp; hostel management system), Stoccoz (warehouse management system) or custom software development."
     />
     <meta name="robots" content="INDEX,FOLLOW" />
+    <link rel="canonical" href="https://www.triassoftware.com/contact.php" />
+    <meta property="og:url" content="https://www.triassoftware.com/contact.php" />
+    <meta property="og:image" content="https://www.triassoftware.com/assets/img/logo.png" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Triasoft" />
 
     <!-- Mobile Specific Metas -->
     <meta
@@ -354,18 +353,18 @@
       <div class="th-menu-area text-center">
         <button class="th-menu-toggle"><i class="fal fa-times"></i></button>
         <div class="mobile-logo">
-          <a href="default.php"><img src="assets/img/logo2.svg" alt="Atek" /></a>
+          <a href="./"><img src="assets/img/logo2.svg" alt="Atek" /></a>
         </div>
         <div class="th-mobile-menu">
           <ul>
             <li class="menu-item mega-menu-wrap">
-              <a href="default.php">Home</a>
+              <a href="./">Home</a>
             </li>
             <li class="menu-item">
-              <a href="default.php#about-sec">About Us</a>
+              <a href="./#about-sec">About Us</a>
             </li>
             <li class="menu-item">
-              <a href="default.php#services">Our Services</a>
+              <a href="./#services">Our Services</a>
             </li>
             <li class="menu-item">
               <a href="products.php">Our Products</a>
@@ -391,7 +390,7 @@
             <div class="row align-items-center justify-content-between">
               <div class="col-auto">
                 <div class="header-logo">
-                  <a href="default.php">
+                  <a href="./">
                     <img
                       src="assets/img/logo-white.png"
                       width="250px"
@@ -404,14 +403,14 @@
                 <nav class="main-menu d-none d-xl-block">
                   <ul>
                     <li class="menu-item mega-menu-wrap">
-                      <a href="default.php">Home</a>
+                      <a href="./">Home</a>
                     </li>
                     <li class="menu-item">
-                      <a href="default.php#about-sec">About Us</a>
+                      <a href="./#about-sec">About Us</a>
                     </li>
 
                     <li class="menu-item">
-                      <a href="default.php#services">Our Services</a>
+                      <a href="./#services">Our Services</a>
                     </li>
                     <li class="menu-item">
                       <a href="products.php">Products</a>
@@ -966,7 +965,7 @@ Map Area
               <div class="widget footer-widget">
                 <div class="th-widget-about">
                   <div class="about-logo">
-                    <a href="default.php"
+                    <a href="./"
                       ><img src="assets/img/logo-white.png" alt="Atek"
                     /></a>
                   </div>
@@ -998,9 +997,9 @@ Map Area
                 <h3 class="widget_title">Useful Link</h3>
                 <div class="menu-all-pages-container">
                   <ul class="menu">
-                    <li><a href="default.php">Home</a></li>
-                    <li><a href="default.php#about-sec">About Us</a></li>
-                    <li><a href="default.php#services">Our Services</a></li>
+                    <li><a href="./">Home</a></li>
+                    <li><a href="./#about-sec">About Us</a></li>
+                    <li><a href="./#services">Our Services</a></li>
                     <li><a href="products.php">Our Products</a></li>
                     <li><a href="contact.php">Contact Us</a></li>
                   </ul>
@@ -1074,7 +1073,7 @@ Map Area
           <div class="row justify-content-between align-items-center">
             <div class="col-lg-6">
               <p class="copyright-text">
-                Copyright © 2025 <a href="default.php">Triasoft</a>. All rights
+                Copyright © 2025 <a href="./">Triasoft</a>. All rights
                 reserved.
               </p>
             </div>

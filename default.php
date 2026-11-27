@@ -1,12 +1,19 @@
 <!DOCTYPE html>
-<html class="no-js" lang="zxx">
+<html class="no-js" lang="en">
   <head>
     <meta charset="utf-8" />
     <meta http-equiv="x-ua-compatible" content="ie=edge" />
-    <title>
-      Triasoft - Web & App Development Services for Digital Transformation
-    </title>
+    <title>Triasoft | RFQ Management, PG Management &amp; WMS ERP Software</title>
+    <meta name="description" content="Triasoft builds business software: RFQ360 Pro RFQ management system, StayLeap PG & hostel management system, Stoccoz warehouse management system (WMS ERP) and garage management software, plus custom web & app development." />
     <meta name="robots" content="INDEX,FOLLOW" />
+    <link rel="canonical" href="https://www.triassoftware.com/" />
+    <meta property="og:url" content="https://www.triassoftware.com/" />
+    <meta property="og:image" content="https://www.triassoftware.com/assets/img/logo.png" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Triasoft" />
+    <meta property="og:title" content="Triasoft | RFQ Management, PG Management &amp; WMS ERP Software" />
+    <meta property="og:description" content="Triasoft builds business software: RFQ360 Pro RFQ management system, StayLeap PG & hostel management system, Stoccoz warehouse management system (WMS ERP) and garage management software, plus custom web & app development." />
+    <meta name="twitter:card" content="summary_large_image" />
 
     <!-- Mobile Specific Metas -->
     <meta
@@ -54,6 +61,20 @@
 
     <!-- Theme Custom CSS -->
     <link rel="stylesheet" href="assets/css/style.css" />
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "Triasoft",
+  "url": "https://www.triassoftware.com/",
+  "logo": "https://www.triassoftware.com/assets/img/logo.png",
+  "description": "Software company building RFQ360 Pro (RFQ management system), StayLeap (PG & hostel management system), Stoccoz (warehouse management system / WMS ERP) and garage management software.",
+  "sameAs": [
+    "https://www.facebook.com/profile.php?id=61577595294412",
+    "https://instagram.com/triasoft_softwares"
+  ]
+}
+    </script>
   </head>
 
   <body>
@@ -296,12 +317,12 @@
       <div class="th-menu-area text-center">
         <button class="th-menu-toggle"><i class="fal fa-times"></i></button>
         <div class="mobile-logo">
-          <a href="default.php"><img src="assets/img/logo2.svg" alt="Atek" /></a>
+          <a href="./"><img src="assets/img/logo2.svg" alt="Atek" /></a>
         </div>
         <div class="th-mobile-menu">
           <ul>
             <li class="menu-item mega-menu-wrap">
-              <a class="active" href="default.php">Home</a>
+              <a class="active" href="./">Home</a>
             </li>
             <li class="menu-item">
               <a href="#">About Us</a>
@@ -333,7 +354,7 @@
             <div class="row align-items-center justify-content-between">
               <div class="col-auto">
                 <div class="header-logo">
-                  <a href="default.php">
+                  <a href="./">
                     <img src="assets/img/logo-white.png" width="250px" />
                   </a>
                 </div>
@@ -342,7 +363,7 @@
                 <nav class="main-menu d-none d-xl-block">
                   <ul>
                     <li class="menu-item mega-menu-wrap">
-                      <a class="active" href="default.php">Home</a>
+                      <a class="active" href="./">Home</a>
                     </li>
                     <li class="menu-item">
                       <a href="#about-sec">About Us</a>
@@ -1896,10 +1917,10 @@ Product Area
                 <div class="c-icon" style="color: #60a5fa;"><i class="fa-solid fa-file-contract"></i></div>
               </div>
               <div class="c-card-content">
-                <h5 class="c-subtitle" style="color: #60a5fa;">Procurement &amp; Commercial</h5>
+                <h5 class="c-subtitle" style="color: #60a5fa;">RFQ Management System</h5>
                 <h3 class="c-title">RFQ360 Pro</h3>
                 <p class="c-desc">
-                  End-to-end procurement, quotation, landed-costing, and commercial management platform for trading &amp; industrial supply companies.
+                  RFQ360 Pro is an RFQ management system for procurement, supplier quotations, landed costing and commercial management in trading &amp; industrial supply companies.
                 </p>
                 <a href="products.php#rfq360pro" class="c-explore">Explore more <i class="fa-solid fa-arrow-right" style="background: #2563eb;"></i></a>
               </div>
@@ -1914,10 +1935,10 @@ Product Area
                 <div class="c-icon"><i class="fa-solid fa-hotel"></i></div>
               </div>
               <div class="c-card-content">
-                <h5 class="c-subtitle">Hostels & PGs</h5>
-                <h3 class="c-title">StayLeap Hostel Management</h3>
+                <h5 class="c-subtitle">PG &amp; Hostel Management System</h5>
+                <h3 class="c-title">StayLeap PG &amp; Hostel Management</h3>
                 <p class="c-desc">
-                  StayLeap streamlines operations, enhances tenant management, and simplifies billing through an innovative mobile app interface.
+                  StayLeap is a PG management system and hostel management software that streamlines tenant management, room allocation and rent billing through a mobile app.
                 </p>
                 <a href="products.php#stayleap" class="c-explore">Explore more <i class="fa-solid fa-arrow-right"></i></a>
               </div>
@@ -1932,10 +1953,10 @@ Product Area
                 <div class="c-icon"><i class="fa-solid fa-warehouse"></i></div>
               </div>
               <div class="c-card-content">
-                <h5 class="c-subtitle" style="color: #22d3ee;">Warehouse Solutions</h5>
-                <h3 class="c-title">Stoccoz ERP System</h3>
+                <h5 class="c-subtitle" style="color: #22d3ee;">Warehouse Management System (WMS)</h5>
+                <h3 class="c-title">Stoccoz WMS ERP</h3>
                 <p class="c-desc">
-                  Manage inventory tracking, stock movements, and order picking with absolute precision. Reduce manual work and boost logic visibility.
+                  Stoccoz is a warehouse management system (WMS ERP) for inventory tracking, stock movements, barcode scanning and order picking with absolute precision.
                 </p>
                 <a href="products.php#warehouse" class="c-explore">Explore more <i class="fa-solid fa-arrow-right" style="background: #0e7490;"></i></a>
               </div>
@@ -1951,7 +1972,7 @@ Product Area
               </div>
               <div class="c-card-content">
                 <h5 class="c-subtitle" style="color: #f59e0b;">Auto & Garage</h5>
-                <h3 class="c-title">Smart Garage System</h3>
+                <h3 class="c-title">Garage Management System</h3>
                 <p class="c-desc">
                   Easily manage customer details, service history, billing, and spare parts inventory in one streamlined centralized platform.
                 </p>
@@ -2776,7 +2797,7 @@ Product Area
               <div class="widget footer-widget">
                 <div class="th-widget-about">
                   <div class="about-logo">
-                    <a href="default.php"
+                    <a href="./"
                       ><img src="assets/img/logo-white.png" alt="Atek"
                     /></a>
                   </div>
@@ -2808,7 +2829,7 @@ Product Area
                 <h3 class="widget_title">Useful Link</h3>
                 <div class="menu-all-pages-container">
                   <ul class="menu">
-                    <li><a href="default.php">Home</a></li>
+                    <li><a href="./">Home</a></li>
                     <li><a href="#about-sec">About Us</a></li>
                     <li><a href="#services">Our Services</a></li>
                     <li><a href="products.php">Our Products</a></li>
@@ -2884,7 +2905,7 @@ Product Area
           <div class="row justify-content-between align-items-center">
             <div class="col-lg-6">
               <p class="copyright-text">
-                Copyright &copy; 2025 <a href="default.php">Triasoft</a>. All rights reserved.
+                Copyright &copy; 2025 <a href="./">Triasoft</a>. All rights reserved.
               </p>
             </div>
             <div class="col-lg-6 text-lg-end text-center">

@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /mail.php
+Disallow: /careers_mail.php
+
+Sitemap: https://www.triassoftware.com/sitemap.xml

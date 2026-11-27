@@ -1,13 +1,19 @@
 <!DOCTYPE html>
-<html class="no-js" lang="zxx">
+<html class="no-js" lang="en">
   <head>
     <meta charset="utf-8" />
     <meta http-equiv="x-ua-compatible" content="ie=edge" />
-    <title>Our Products – Triasoft</title>
+    <title>RFQ Management System, PG Management Software &amp; WMS ERP | Triasoft Products</title>
     <meta name="author" content="Triasoft" />
-    <meta name="description" content="Explore Triasoft's full range of software products including RFQ360 Pro, StayLeap, Garage Management, Warehouse Management, and Ecommerce solutions." />
-    <meta name="keywords" content="Triasoft products, RFQ360 Pro, StayLeap, Garage Management, Warehouse Management, Ecommerce, procurement software" />
+    <meta name="description" content="Triasoft software products: RFQ360 Pro RFQ management system, StayLeap PG &amp; hostel management system, Stoccoz warehouse management system (WMS ERP), garage management system and ecommerce apps." />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Triasoft" />
+    <meta property="og:title" content="RFQ Management System, PG Management Software &amp; WMS ERP | Triasoft" />
+    <meta property="og:description" content="Triasoft software products: RFQ360 Pro RFQ management system, StayLeap PG &amp; hostel management system, Stoccoz warehouse management system (WMS ERP), garage management system and ecommerce apps." />
     <meta name="robots" content="INDEX,FOLLOW" />
+    <link rel="canonical" href="https://www.triassoftware.com/products.php" />
+    <meta property="og:url" content="https://www.triassoftware.com/products.php" />
+    <meta property="og:image" content="https://www.triassoftware.com/assets/img/logo.png" />
     <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
     <link rel="icon" type="image/png" href="assets/img/logo.png" />
     <link rel="shortcut icon" href="assets/img/logo.png" type="image/x-png" />
@@ -236,6 +242,10 @@
       .prod-header h2 {
         font-size:clamp(2rem,4vw,3rem);font-weight:900;color:#fff;
         margin-bottom:.8rem;line-height:1.1;letter-spacing:-.02em;
+      }
+      .prod-header h2 .ph-h2-kw {
+        display:block;font-size:.45em;font-weight:600;letter-spacing:0;
+        color:rgba(255,255,255,0.7);margin-top:.35rem;line-height:1.3;
       }
       .prod-header .ph-tagline {
         color:rgba(255,255,255,0.78);font-size:1.05rem;
@@ -474,6 +484,85 @@
         .prod-hero { min-height:auto;padding:130px 0 60px; }
       }
     </style>
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ItemList",
+  "name": "Triasoft software products",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "item": {
+        "@type": "SoftwareApplication",
+        "name": "RFQ360 Pro",
+        "alternateName": "RFQ management system",
+        "applicationCategory": "BusinessApplication",
+        "applicationSubCategory": "RFQ & Procurement Management Software",
+        "operatingSystem": "Web, Android, iOS",
+        "description": "RFQ management system for procurement, supplier RFQ sourcing, landed costing, quotation generation and margin control.",
+        "publisher": {
+          "@type": "Organization",
+          "name": "Triasoft"
+        },
+        "url": "https://rfq360pro.com/"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "item": {
+        "@type": "SoftwareApplication",
+        "name": "StayLeap",
+        "alternateName": "PG management system",
+        "applicationCategory": "BusinessApplication",
+        "applicationSubCategory": "PG & Hostel Management Software",
+        "operatingSystem": "Web, Android, iOS",
+        "description": "PG management system and hostel management ERP for tenant onboarding, room allocation, rent billing, maintenance and owner/tenant mobile apps.",
+        "publisher": {
+          "@type": "Organization",
+          "name": "Triasoft"
+        }
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "item": {
+        "@type": "SoftwareApplication",
+        "name": "Stoccoz",
+        "alternateName": "Warehouse management system (WMS ERP)",
+        "applicationCategory": "BusinessApplication",
+        "applicationSubCategory": "Warehouse Management System",
+        "operatingSystem": "Web, Android, iOS",
+        "description": "Warehouse management system (WMS ERP) with barcode scanning, real-time inventory, put-away, picking, packing and dispatch.",
+        "publisher": {
+          "@type": "Organization",
+          "name": "Triasoft"
+        },
+        "url": "https://stoccoz.com"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 4,
+      "item": {
+        "@type": "SoftwareApplication",
+        "name": "Garage Management System",
+        "alternateName": "Garage management software",
+        "applicationCategory": "BusinessApplication",
+        "applicationSubCategory": "Garage & Workshop Management Software",
+        "operatingSystem": "Web, Android, iOS",
+        "description": "Garage management software for customer details, service history, job cards, billing and spare parts inventory.",
+        "publisher": {
+          "@type": "Organization",
+          "name": "Triasoft"
+        }
+      }
+    }
+  ]
+}
+    </script>
   </head>
   <body>
 
@@ -560,13 +649,13 @@
       <div class="th-menu-area text-center">
         <button class="th-menu-toggle"><i class="fal fa-times"></i></button>
         <div class="mobile-logo">
-          <a href="default.php"><img src="assets/img/logo2.svg" alt="Triasoft" /></a>
+          <a href="./"><img src="assets/img/logo2.svg" alt="Triasoft" /></a>
         </div>
         <div class="th-mobile-menu">
           <ul>
-            <li class="menu-item"><a href="default.php">Home</a></li>
-            <li class="menu-item"><a href="default.php#about-sec">About Us</a></li>
-            <li class="menu-item"><a href="default.php#services">Our Services</a></li>
+            <li class="menu-item"><a href="./">Home</a></li>
+            <li class="menu-item"><a href="./#about-sec">About Us</a></li>
+            <li class="menu-item"><a href="./#services">Our Services</a></li>
             <li class="menu-item"><a class="active" href="products.php">Our Products</a></li>
             <li class="menu-item"><a href="careers.php">Careers</a></li>
             <li class="menu-item"><a href="contact.php">Contact us</a></li>
@@ -591,15 +680,15 @@
             <div class="row align-items-center justify-content-between">
               <div class="col-auto">
                 <div class="header-logo">
-                  <a href="default.php"><img src="assets/img/logo-white.png" width="250px" alt="Triasoft" /></a>
+                  <a href="./"><img src="assets/img/logo-white.png" width="250px" alt="Triasoft" /></a>
                 </div>
               </div>
               <div class="col-auto">
                 <nav class="main-menu d-none d-xl-block">
                   <ul>
-                    <li class="menu-item"><a href="default.php">Home</a></li>
-                    <li class="menu-item"><a href="default.php#about-sec">About Us</a></li>
-                    <li class="menu-item"><a href="default.php#services">Our Services</a></li>
+                    <li class="menu-item"><a href="./">Home</a></li>
+                    <li class="menu-item"><a href="./#about-sec">About Us</a></li>
+                    <li class="menu-item"><a href="./#services">Our Services</a></li>
                     <li class="menu-item"><a class="active" href="products.php">Products</a></li>
                     <li class="menu-item"><a href="careers.php">Careers</a></li>
                     <li class="menu-item"><a href="contact.php">Contact us</a></li>
@@ -634,7 +723,7 @@
                 5 Industry-Ready Products
               </div>
               <h1>Software That Powers <span class="accent">Every Industry</span></h1>
-              <p class="hero-sub">From procurement &amp; quotation management to hostel &amp; warehouse solutions — Triasoft delivers intelligent, scalable software built for real business challenges.</p>
+              <p class="hero-sub">From an RFQ management system and PG management software to a warehouse management system (WMS ERP) — Triasoft delivers intelligent, scalable software built for real business challenges.</p>
               <div class="hero-stats">
                 <div class="hero-stat-item">
                   <div class="num">5+</div>
@@ -745,8 +834,8 @@
           <div class="ph-orb ph-orb-1"></div>
           <div class="ph-orb ph-orb-2"></div>
           <div class="ph-content">
-            <span class="ph-badge">Procurement &amp; Commercial Platform</span>
-            <h2>RFQ360 Pro</h2>
+            <span class="ph-badge">RFQ Management System</span>
+            <h2>RFQ360 Pro <span class="ph-h2-kw">RFQ Management System</span></h2>
             <p class="ph-tagline">An end-to-end procurement, quotation, and commercial management platform designed for trading, distribution, and industrial supply companies.</p>
             <div class="ph-stats">
               <div class="ph-stat"><span class="n">10x Faster</span><span class="l">Quotation Speed</span></div>
@@ -756,7 +845,7 @@
           </div>
           <div class="ph-logo-wrap">
             <a href="https://rfq360pro.com/" target="_blank" title="Visit RFQ360 Pro Website">
-              <img src="./assets/img/rfq360pro.png" class="ph-logo" alt="RFQ360 Pro" style="background:rgba(255,255,255,0.08);border:1px solid rgba(96,165,250,0.3);padding:15px;" />
+              <img src="./assets/img/rfq360pro.png" class="ph-logo" alt="RFQ360 Pro RFQ management system" style="background:rgba(255,255,255,0.08);border:1px solid rgba(96,165,250,0.3);padding:15px;" />
             </a>
           </div>
         </div>
@@ -895,8 +984,8 @@
           <div class="ph-orb ph-orb-1"></div>
           <div class="ph-orb ph-orb-2"></div>
           <div class="ph-content">
-            <span class="ph-badge">Hostel &amp; PG ERP</span>
-            <h2>StayLeap</h2>
+            <span class="ph-badge">PG &amp; Hostel Management System</span>
+            <h2>StayLeap <span class="ph-h2-kw">PG &amp; Hostel Management System</span></h2>
             <p class="ph-tagline">The complete digital backbone for hostel and paying-guest accommodation businesses — from tenant onboarding to rent collection, all in one platform.</p>
             <div class="ph-stats">
               <div class="ph-stat"><span class="n">100+</span><span class="l">Hostels Managed</span></div>
@@ -905,13 +994,13 @@
             </div>
           </div>
           <div class="ph-logo-wrap">
-            <img src="./assets/img/stayleap.png" class="ph-logo" alt="StayLeap" />
+            <img src="./assets/img/stayleap.png" class="ph-logo" alt="StayLeap PG and hostel management system" />
           </div>
         </div>
 
         <!-- Intro -->
         <p class="prod-intro">
-          StayLeap is a comprehensive ERP solution built exclusively for hostel and PG (Paying Guest) accommodation owners. It streamlines every aspect of operations — tenant onboarding, room allocation, billing, maintenance tracking, and communication — all under one intelligent roof. The seamless mobile app gives both owners and tenants a modern, real-time experience.
+          StayLeap is a PG management system and hostel management ERP built exclusively for hostel and PG (Paying Guest) accommodation owners. It streamlines every aspect of operations — tenant onboarding, room allocation, billing, maintenance tracking, and communication — all under one intelligent roof. The seamless mobile app gives both owners and tenants a modern, real-time experience.
         </p>
 
         <!-- Why -->
@@ -1051,7 +1140,7 @@
             </div>
           </div>
           <div class="ph-logo-wrap">
-            <img src="./assets/img/garage.png" class="ph-logo" alt="Garage Management System" style="background:rgba(255,255,255,0.12);" />
+            <img src="./assets/img/garage.png" class="ph-logo" alt="Garage management system software" style="background:rgba(255,255,255,0.12);" />
           </div>
         </div>
 
@@ -1183,8 +1272,8 @@
           <div class="ph-orb ph-orb-1"></div>
           <div class="ph-orb ph-orb-2"></div>
           <div class="ph-content">
-            <span class="ph-badge">Warehouse WMS</span>
-            <h2>Stoccoz</h2>
+            <span class="ph-badge">Warehouse Management System (WMS ERP)</span>
+            <h2>Stoccoz <span class="ph-h2-kw">Warehouse Management System (WMS ERP)</span></h2>
             <p class="ph-tagline">Total visibility and control over your warehouse — from goods receipt through dispatch, with barcode scanning, order automation, and live inventory tracking.</p>
             <div class="ph-stats">
               <div class="ph-stat"><span class="n">Real-Time</span><span class="l">Stock Visibility</span></div>
@@ -1193,12 +1282,12 @@
             </div>
           </div>
           <div class="ph-logo-wrap">
-            <img src="./assets/img/Stoccoz.png" class="ph-logo" alt="Warehouse Management" style="background:rgba(255,255,255,0.1);" />
+            <img src="./assets/img/Stoccoz.png" class="ph-logo" alt="Stoccoz warehouse management system (WMS)" style="background:rgba(255,255,255,0.1);" />
           </div>
         </div>
 
         <p class="prod-intro">
-          The Warehouse Management Software (WMS) is a powerful, scalable system giving businesses complete control over warehouse operations. Every movement — receiving, put-away, picking, packing, and shipping — is tracked in real time. Reduce errors, eliminate stock discrepancies, and fulfil orders faster with intelligent automation and seamless barcode integration.
+          Stoccoz is a powerful, scalable warehouse management system (WMS ERP) giving businesses complete control over warehouse operations. Every movement — receiving, put-away, picking, packing, and shipping — is tracked in real time. Reduce errors, eliminate stock discrepancies, and fulfil orders faster with intelligent automation and seamless barcode integration.
         </p>
 
         <div class="why-row">
@@ -1336,7 +1425,7 @@
             </div>
           </div>
           <div class="ph-logo-wrap">
-            <img src="./assets/img/Ecommerce.png" class="ph-logo" alt="Ecommerce" style="background:rgba(255,255,255,0.12);" />
+            <img src="./assets/img/Ecommerce.png" class="ph-logo" alt="Ecommerce web and mobile apps" style="background:rgba(255,255,255,0.12);" />
           </div>
         </div>
 
@@ -1514,7 +1603,7 @@
             <div class="col-md-6 col-xl-4">
               <div class="widget footer-widget">
                 <div class="th-widget-about">
-                  <div class="about-logo"><a href="default.php"><img src="assets/img/logo-white.png" alt="Triasoft" /></a></div>
+                  <div class="about-logo"><a href="./"><img src="assets/img/logo-white.png" alt="Triasoft" /></a></div>
                   <p class="about-text">Empower businesses with innovative, scalable, and intelligent software solutions that drive efficiency, growth, and digital transformation.</p>
                   <div class="th-social">
                     <a href="https://www.facebook.com/profile.php?id=61577595294412"><i class="fab fa-facebook-f"></i></a>
@@ -1530,9 +1619,9 @@
                 <h3 class="widget_title">Useful Link</h3>
                 <div class="menu-all-pages-container">
                   <ul class="menu">
-                    <li><a href="default.php">Home</a></li>
-                    <li><a href="default.php#about-sec">About us</a></li>
-                    <li><a href="default.php#services">Our Services</a></li>
+                    <li><a href="./">Home</a></li>
+                    <li><a href="./#about-sec">About us</a></li>
+                    <li><a href="./#services">Our Services</a></li>
                     <li><a href="products.php">Our Products</a></li>
                     <li><a href="contact.php">Contact Us</a></li>
                   </ul>
@@ -1572,7 +1661,7 @@
         <div class="container">
           <div class="row justify-content-between align-items-center">
             <div class="col-lg-6">
-              <p class="copyright-text">Copyright &copy; 2025 <a href="default.php">Triasoft</a>. All rights reserved.</p>
+              <p class="copyright-text">Copyright &copy; 2025 <a href="./">Triasoft</a>. All rights reserved.</p>
             </div>
             <div class="col-lg-6 text-lg-end text-center">
               <div class="footer-links">
